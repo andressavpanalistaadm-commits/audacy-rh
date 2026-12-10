@@ -1,0 +1,167 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: #f4f6f4;
+  color: #26342d;
+}
+
+.app {
+  min-height: 100vh;
+}
+
+.topbar {
+  height: 76px;
+  background: #10251d;
+  color: white;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0 7%;
+}
+
+.brand {
+  font-size: 24px;
+  font-weight: 800;
+  letter-spacing: 2px;
+}
+
+.brand span {
+  color: #a9c9ae;
+}
+
+.user {
+  font-size: 13px;
+  color: #d7e2da;
+}
+
+.welcome {
+  padding: 65px 7% 40px;
+}
+
+.eyebrow {
+  color: #64836d;
+  font-size: 12px;
+  font-weight: bold;
+  letter-spacing: 2px;
+  margin-bottom: 14px;
+}
+
+.welcome h1 {
+  font-size: 34px;
+  margin-bottom: 12px;
+}
+
+.welcome p:last-child {
+  color: #748078;
+  font-size: 15px;
+}
+
+.panel {
+  margin: 0 7% 50px;
+  background: white;
+  border-radius: 12px;
+  padding: 30px;
+  box-shadow: 0 4px 20px rgba(20, 45, 30, 0.05);
+}
+
+.panel h2 {
+  font-size: 21px;
+  margin-bottom: 8px;
+}
+
+.panel > p {
+  color: #7b867f;
+  font-size: 14px;
+  margin-bottom: 25px;
+}
+
+.company-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 16px;
+}
+
+.company-card {
+  background: #fff;
+  border: 1px solid #e2e8e3;
+  border-radius: 9px;
+  min-height: 145px;
+  padding: 20px;
+  text-align: left;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 12px;
+  cursor: pointer;
+  color: #26342d;
+  transition: 0.2s;
+}
+
+.company-card:hover,
+.company-card.selected {
+  border-color: #416b50;
+  background: #f4f8f4;
+  transform: translateY(-2px);
+}
+
+.company-icon {
+  color: #416b50;
+  font-size: 22px;
+}
+
+.company-card strong {
+  font-size: 15px;
+}
+
+.access {
+  color: #64836d;
+  font-size: 12px;
+}
+
+.selection {
+  margin-top: 24px;
+  padding: 15px;
+  background: #edf5ee;
+  border-radius: 7px;
+  color: #345b40;
+  font-size: 14px;
+}
+
+footer {
+  text-align: center;
+  color: #929b95;
+  font-size: 12px;
+  padding: 20px;
+}
+
+@media (max-width: 750px) {
+  .topbar {
+    padding: 0 20px;
+  }
+
+  .user {
+    font-size: 11px;
+  }
+
+  .welcome {
+    padding: 45px 20px 30px;
+  }
+
+  .welcome h1 {
+    font-size: 27px;
+  }
+
+  .panel {
+    margin: 0 15px 35px;
+    padding: 20px;
+  }
+
+  .company-grid {
+    grid-template-columns: 1fr;
+  }
+}
